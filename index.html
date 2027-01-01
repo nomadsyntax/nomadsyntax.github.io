@@ -27,6 +27,7 @@
     <nav aria-label="Page">
       <a href="#work">Work</a>
       <a href="#home">Homelab</a>
+      <a href="#agents">AI agents</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -125,24 +126,39 @@
     </div>
   </section>
 
-  <section class="wrap">
+  <section id="agents" class="wrap">
     <article class="project">
       <div class="text">
-        <h3>A Windows domain built to be attacked</h3>
-        <p>This lab has a Windows Server 2022 domain controller, a Windows 11 workstation, an attack machine and Security Onion watching the traffic. A firewall keeps it away from my home network.</p>
-        <p>The domain has the mistakes real companies make: weak service account passwords, too many rights and old passwords left in Group Policy. Ten challenges lead from a first login to Domain Admin.</p>
-        <p>I check the defender’s side too. When an attacker requests a ticket for a weak service account (Kerberoasting), it shows up as event 4769 with RC4 encryption.</p>
+        <h3>82 scheduled jobs, and only 14 use AI</h3>
+        <p>An AI assistant runs the schedule for my homelab: backups, security logins, updates, monitoring, and whether the documentation still matches the servers. Most jobs are plain scripts, because a script is cheaper and gives the same answer every time. AI gets the work that needs judgment, like sorting mail or writing a summary.</p>
+        <p>The checks report what changed, and an 8:30 brief each morning sums it up. Urgent problems still reach me right away.</p>
+        <p>Model API calls go through one gateway that tracks usage and cost. It handled about 16,000 requests in December 2026.</p>
       </div>
       <figure>
-        <div class="lab">
-          <ol class="path">
-            <li><strong>Attacker</strong> Kali Linux</li>
-            <li><strong>Workstation</strong> Windows 11</li>
-            <li><strong>Domain controller</strong> Server 2022</li>
-          </ol>
-          <p class="sensor"><strong>Security Onion</strong> sees the traffic and the Windows event logs</p>
-        </div>
-        <figcaption>The isolated lab network. Yellow is the attack path.</figcaption>
+        <div class="dots" aria-hidden="true"><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <figcaption>One dot per job. Yellow jobs call an AI model, and the other 68 are plain scripts. Counted January 1, 2027.</figcaption>
+      </figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <h3>Every agent has limits</h3>
+        <p>An agent can be wrong, so each one gets only the access its job needs. I treat what it finds as a lead to check.</p>
+        <p>New ones start on trial. The security investigator has logged its decisions since October without acting on them. Tested on a real week, it explained 65 of 82 findings with evidence, got none of those wrong, and left 17 for me. It follows fixed rules today. Adding an AI model is a later step.</p>
+      </div>
+      <figure>
+        <ul class="limits">
+          <li><strong>Code reviewer</strong>
+            <dl><div><dt>Can</dt><dd>Read the week’s code changes and report problems</dd></div>
+            <div><dt>Can’t</dt><dd>Run commands, use the web or keep a login</dd></div></dl></li>
+          <li><strong>Alert investigator</strong>
+            <dl><div><dt>Can</dt><dd>Read logs and status, then propose a fix</dd></div>
+            <div><dt>Can’t</dt><dd>Apply that fix until I reply “fix”</dd></div></dl></li>
+          <li><strong>Security investigator, on trial</strong>
+            <dl><div><dt>Can</dt><dd>Mark a finding explained when it can cite evidence</dd></div>
+            <div><dt>Can’t</dt><dd>Change anything, or close a finding on a guess</dd></div></dl></li>
+        </ul>
+        <figcaption>Three of the agents, and where each one stops.</figcaption>
       </figure>
     </article>
 
@@ -161,6 +177,26 @@
           <p class="in"><strong>Done</strong> The service is answering again.</p>
         </div>
         <figcaption>The first message is a real fix from October 10, 2026, reworded. The rest is an example.</figcaption>
+      </figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <h3>A Windows domain built to be attacked</h3>
+        <p>This lab has a Windows Server 2022 domain controller, a Windows 11 workstation, an attack machine and Security Onion watching the traffic. A firewall keeps it away from my home network.</p>
+        <p>The domain has the mistakes real companies make: weak service account passwords, too many rights and old passwords left in Group Policy. Ten challenges lead from a first login to Domain Admin.</p>
+        <p>I check the defender’s side too. When an attacker requests a ticket for a weak service account (Kerberoasting), it shows up as event 4769 with RC4 encryption.</p>
+      </div>
+      <figure>
+        <div class="lab">
+          <ol class="path">
+            <li><strong>Attacker</strong> Kali Linux</li>
+            <li><strong>Workstation</strong> Windows 11</li>
+            <li><strong>Domain controller</strong> Server 2022</li>
+          </ol>
+          <p class="sensor"><strong>Security Onion</strong> sees the traffic and the Windows event logs</p>
+        </div>
+        <figcaption>The isolated lab network. Yellow is the attack path.</figcaption>
       </figure>
     </article>
 
@@ -226,7 +262,8 @@
     <dl class="skills">
       <div><dt>Identity and access</dt><dd>Microsoft Entra ID, Okta, Active Directory, SSO, self-service password reset, RBAC</dd></div>
       <div><dt>Cloud and endpoint</dt><dd>Microsoft 365, Intune, Exchange Online, Windows, macOS, AWS</dd></div>
-      <div><dt>Automation</dt><dd>PowerShell, Microsoft Graph API, Atlassian Rovo agents</dd></div>
+      <div><dt>Automation</dt><dd>PowerShell, Microsoft Graph API, user provisioning and offboarding</dd></div>
+      <div><dt>AI</dt><dd>Atlassian Rovo agents, Claude Code, LiteLLM, Langfuse, Ollama, Model Context Protocol (MCP)</dd></div>
       <div><dt>Service management</dt><dd>Jira Service Management, Confluence, ServiceNow, ITIL practices</dd></div>
       <div><dt>Infrastructure</dt><dd>VMware ESXi, Proxmox, Windows Server, Linux, networking</dd></div>
       <div><dt>Collaboration</dt><dd>Google Workspace, Slack, SharePoint, Adobe</dd></div>

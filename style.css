@@ -122,8 +122,10 @@ figcaption { margin-top: 1rem; }
 /* Ticket */
 .ticket { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .request { padding: 1.5rem; font-size: 1.1875rem; font-weight: 600; }
-.ticket dl { border-left: 6px solid var(--cable); margin: 0 1.5rem 1.5rem; }
-.ticket dl div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0 1rem; padding: 0.35rem 0 0.35rem 1rem; }
+.ticket dl { margin: 0 1.5rem 1.5rem; }
+.ticket dl div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0 1rem; padding: 0.35rem 0 0.35rem 1rem; border-left: 6px solid var(--cable); }
+.ticket .person { border-left: 6px dotted var(--muted); }
+.ticket dd span { display: block; color: var(--muted); font-weight: 400; font-size: 0.9375rem; }
 .ticket dt { color: var(--muted); }
 .ticket dd { font-weight: 600; }
 @media (max-width: 30rem) { .ticket dl div { grid-template-columns: 1fr; } }

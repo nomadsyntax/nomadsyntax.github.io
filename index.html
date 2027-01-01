@@ -33,7 +33,7 @@
     </nav>
     <p class="who"><strong>Geovanny Pimentel</strong> IT Service Desk Operations Lead at Zelis</p>
     <h1>I run an IT service desk and automate the work that fills it.</h1>
-    <p class="lead">I joined Zelis, a healthcare technology company, in L2 support in 2022 and was promoted to lead in April 2026. My tools handle account setup, licenses, access and offboarding across Microsoft 365.</p>
+    <p class="lead">I joined Zelis, a healthcare technology company, in L2 support in 2022 and was promoted to lead in April 2026. Since 2025 I have designed, built and run the AI agents, automations and support tools behind its service desk.</p>
     <p class="actions">
       <a class="button main" href="Geovanny-Pimentel-Resume.pdf">View resume (PDF)</a>
       <a class="button" href="https://www.linkedin.com/in/geovanny-pimentel">LinkedIn</a>
@@ -49,38 +49,38 @@
 
     <article class="project">
       <div class="text">
-        <h3>ZABER handles an account from first day to last</h3>
-        <p>ZABER is a PowerShell automation suite built on the Microsoft Graph API. I designed it and I maintain it. It creates users, assigns licenses, manages access and runs offboarding across Microsoft 365.</p>
-        <p>As an L2 engineer I had already scripted onboarding, offboarding and routine access requests, which cut manual effort and provisioning errors.</p>
-        <p class="note">ZABER belongs to Zelis, so there is no code or screenshot here.</p>
-      </div>
-      <figure>
-        <ol class="track">
-          <li><strong>Joins</strong> Account created</li>
-          <li><strong>Gets set up</strong> Licenses assigned</li>
-          <li><strong>Changes needs</strong> Access updated</li>
-          <li><strong>Leaves</strong> Offboarding run</li>
-        </ol>
-        <figcaption>What ZABER does over the life of one account.</figcaption>
-      </figure>
-    </article>
-
-    <article class="project">
-      <div class="text">
-        <h3>AI agents that sort tickets before a technician opens them</h3>
-        <p>I deployed Atlassian Rovo agents to production in Jira Service Management. They classify incoming tickets, route them by priority and suggest knowledge-base articles in real time.</p>
-        <p>Technicians spend less time sorting tickets by hand.</p>
+        <h3>AI that triages tickets, with people in charge</h3>
+        <p>I designed the Atlassian Rovo agents behind our service desk, and I run them. They cover self-service chat, ticket triage, replies, quality review and knowledge articles.</p>
+        <p>The triage agent suggests a category and a priority. A change is applied only if the answer passes checks and the agent is confident enough. Routing and escalation stay with people, and nothing the AI writes becomes a knowledge article until it is reviewed.</p>
       </div>
       <figure>
         <div class="ticket">
           <p class="request">“I can’t open the finance shared mailbox.”</p>
           <dl>
-            <div><dt>Type</dt><dd>Access request</dd></div>
-            <div><dt>Priority</dt><dd>Medium</dd></div>
-            <div><dt>Suggested article</dt><dd>Request access to a shared mailbox</dd></div>
+            <div><dt>Category</dt><dd>Access <span>applied by AI</span></dd></div>
+            <div><dt>Priority</dt><dd>Medium <span>applied by AI</span></dd></div>
+            <div class="person"><dt>Queue</dt><dd>L2 support <span>suggested, a person decides</span></dd></div>
           </dl>
         </div>
-        <figcaption>A made-up ticket, showing what the agents fill in.</figcaption>
+        <figcaption>A made-up ticket. Yellow marks what the AI may change by itself.</figcaption>
+      </figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <h3>Support tools that prevent mistakes</h3>
+        <p>ZABER is a PowerShell desktop tool I built for technicians. It looks up users and devices, checks lockouts and resets passwords from one window, through Microsoft Graph and Active Directory.</p>
+        <p>I also built a new-hire access tool. It copies the right groups from a similar employee, and leaves out the restricted ones.</p>
+        <p class="note">These tools belong to Zelis, so there is no code or screenshot here.</p>
+      </div>
+      <figure>
+        <ol class="track">
+          <li><strong>Compare</strong> Pick a similar employee</li>
+          <li><strong>Filter</strong> Restricted groups removed</li>
+          <li><strong>Assign</strong> Allowed groups added</li>
+          <li><strong>Record</strong> Every result logged</li>
+        </ol>
+        <figcaption>How the new-hire access tool works.</figcaption>
       </figure>
     </article>
   </section>
@@ -212,7 +212,7 @@
           <h3>Service Desk Operations Lead</h3>
           <p class="where">Zelis, Morristown, NJ</p>
           <ul>
-            <li>Lead service desk operations and own the automation roadmap.</li>
+            <li>Lead service desk operations and own its AI, automation and reporting.</li>
             <li>Work with infrastructure, security and business teams on incidents and change control.</li>
             <li>Mentor L1 and L2 technicians, and own the documentation standards and escalation playbooks.</li>
           </ul>
@@ -234,7 +234,7 @@
         <p class="when">Apr 2021 to Oct 2021</p>
         <div>
           <h3>Laboratory Technician</h3>
-          <p class="where">Veritas Services &amp; Engineering, via TEKsystems</p>
+          <p class="where">Veritas Services &amp; Engineering, contract via TEKsystems</p>
           <p>Assembled, tested and integrated server, network and storage hardware.</p>
         </div>
       </li>
@@ -262,7 +262,7 @@
     <dl class="skills">
       <div><dt>Identity and access</dt><dd>Microsoft Entra ID, Okta, Active Directory, SSO, self-service password reset, RBAC</dd></div>
       <div><dt>Cloud and endpoint</dt><dd>Microsoft 365, Intune, Exchange Online, Windows, macOS, AWS</dd></div>
-      <div><dt>Automation</dt><dd>PowerShell, Microsoft Graph API, user provisioning and offboarding</dd></div>
+      <div><dt>Automation</dt><dd>PowerShell, Microsoft Graph API, Jira and Confluence automation, GitHub Actions</dd></div>
       <div><dt>AI</dt><dd>Atlassian Rovo agents, Claude Code, LiteLLM, Langfuse, Ollama, Model Context Protocol (MCP)</dd></div>
       <div><dt>Service management</dt><dd>Jira Service Management, Confluence, ServiceNow, ITIL practices</dd></div>
       <div><dt>Infrastructure</dt><dd>VMware ESXi, Proxmox, Windows Server, Linux, networking</dd></div>

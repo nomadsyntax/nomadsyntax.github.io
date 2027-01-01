@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Geovanny Pimentel</title>
+<meta name="description" content="IT Service Desk Operations Lead. I run an IT service desk and automate the work that fills it: Microsoft 365, Entra ID, PowerShell and AI agents.">
+<link rel="canonical" href="https://nomadsyntax.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nomadsyntax.github.io/">
+<meta property="og:title" content="Geovanny Pimentel, IT Service Desk Operations Lead">
+<meta property="og:description" content="I run an IT service desk and automate the work that fills it.">
+<meta property="og:image" content="https://nomadsyntax.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c4a57">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Page">
+      <a href="#work">Work</a>
+      <a href="#home">Homelab</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="who"><strong>Geovanny Pimentel</strong> IT Service Desk Operations Lead at Zelis</p>
+    <h1>I run an IT service desk and automate the work that fills it.</h1>
+    <p class="lead">I joined Zelis, a healthcare technology company, in L2 support in 2022 and was promoted to lead in April 2026. My tools handle account setup, licenses, access and offboarding across Microsoft 365.</p>
+    <p class="actions">
+      <a class="button main" href="Geovanny-Pimentel-Resume.pdf">View resume (PDF)</a>
+      <a class="button" href="https://www.linkedin.com/in/geovanny-pimentel">LinkedIn</a>
+      <a class="button" href="mailto:Geovanny.Pimentel@gmail.com">Email me</a>
+    </p>
+  </div>
+  <div class="cable" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section id="work" class="wrap">
+    <h2>At work</h2>
+
+    <article class="project">
+      <div class="text">
+        <h3>ZABER handles an account from first day to last</h3>
+        <p>ZABER is a PowerShell automation suite built on the Microsoft Graph API. I designed it and I maintain it. It creates users, assigns licenses, manages access and runs offboarding across Microsoft 365.</p>
+        <p>As an L2 engineer I had already scripted onboarding, offboarding and routine access requests, which cut manual effort and provisioning errors.</p>
+        <p class="note">ZABER belongs to Zelis, so there is no code or screenshot here.</p>
+      </div>
+      <figure>
+        <ol class="track">
+          <li><strong>Joins</strong> Account created</li>
+          <li><strong>Gets set up</strong> Licenses assigned</li>
+          <li><strong>Changes needs</strong> Access updated</li>
+          <li><strong>Leaves</strong> Offboarding run</li>
+        </ol>
+        <figcaption>What ZABER does over the life of one account.</figcaption>
+      </figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <h3>AI agents that sort tickets before a technician opens them</h3>
+        <p>I deployed Atlassian Rovo agents to production in Jira Service Management. They classify incoming tickets, route them by priority and suggest knowledge-base articles in real time.</p>
+        <p>Technicians spend less time sorting tickets by hand.</p>
+      </div>
+      <figure>
+        <div class="ticket">
+          <p class="request">“I can’t open the finance shared mailbox.”</p>
+          <dl>
+            <div><dt>Type</dt><dd>Access request</dd></div>
+            <div><dt>Priority</dt><dd>Medium</dd></div>
+            <div><dt>Suggested article</dt><dd>Request access to a shared mailbox</dd></div>
+          </dl>
+        </div>
+        <figcaption>A made-up ticket, showing what the agents fill in.</figcaption>
+      </figure>
+    </article>
+  </section>
+
+  <section id="home" class="wrap">
+    <h2>At home</h2>
+    <p class="intro">My homelab runs like a small production environment: two servers, about 40 containers and virtual machines, monitoring, backups and written runbooks. I build much of it with AI coding agents. I set the goals, approve the changes and answer for the result.</p>
+  </section>
+
+  <section class="outage" aria-labelledby="outage-title">
+    <div class="wrap">
+      <h3 id="outage-title">My main server died. Two minutes later, the other one took over.</h3>
+      <figure>
+        <div class="lanes">
+          <p class="lane-name">Main server</p>
+          <div class="lane"><span class="run a"></span><span class="run stall"></span><span class="mark dead"></span></div>
+          <p class="lane-name">Second server</p>
+          <div class="lane"><span class="run standby"></span><span class="run b"></span></div>
+          <div class="ticks" aria-hidden="true"><span>6:50</span><span>6:51</span><span>6:52</span><span>6:53</span><span>6:54</span><span>6:55</span><span>6:56</span><span>6:57</span></div>
+        </div>
+        <figcaption>The morning of November 28, 2026, drawn to scale. Yellow is where the six protected services were running.</figcaption>
+      </figure>
+      <ol class="events">
+        <li><strong>6:51 a.m.</strong> The boot drive stalls, and whatever depends on it slows down.</li>
+        <li><strong>6:53 a.m.</strong> The main server goes dark.</li>
+        <li><strong>6:55 a.m.</strong> The second server confirms the failure and restarts the six services from copies made every five minutes. Nobody touched it.</li>
+      </ol>
+      <div class="columns">
+        <div>
+          <h4>What went wrong</h4>
+          <p>Sixteen scheduled jobs still failed, because they needed the dead server. Some smart home devices were offline for six days: their radio was plugged into it.</p>
+        </div>
+        <div>
+          <h4>What caused it</h4>
+          <p>The server died again that evening. This time monitoring caught the boot drive 98% busy and completing no writes.</p>
+        </div>
+        <div>
+          <h4>What changed</h4>
+          <p>The system moved to a different drive that night while it was running. The failed jobs now have a route through the second server.</p>
+        </div>
+      </div>
+      <p class="backup">Backups get the same treatment. Every week one container is restored, checked and deleted. By the end of 2026, 17 different containers had come back this way.</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <article class="project">
+      <div class="text">
+        <h3>A Windows domain built to be attacked</h3>
+        <p>This lab has a Windows Server 2022 domain controller, a Windows 11 workstation, an attack machine and Security Onion watching the traffic. A firewall keeps it away from my home network.</p>
+        <p>The domain has the mistakes real companies make: weak service account passwords, too many rights and old passwords left in Group Policy. Ten challenges lead from a first login to Domain Admin.</p>
+        <p>I check the defender’s side too. When an attacker requests a ticket for a weak service account (Kerberoasting), it shows up as event 4769 with RC4 encryption.</p>
+      </div>
+      <figure>
+        <div class="lab">
+          <ol class="path">
+            <li><strong>Attacker</strong> Kali Linux</li>
+            <li><strong>Workstation</strong> Windows 11</li>
+            <li><strong>Domain controller</strong> Server 2022</li>
+          </ol>
+          <p class="sensor"><strong>Security Onion</strong> sees the traffic and the Windows event logs</p>
+        </div>
+        <figcaption>The isolated lab network. Yellow is the attack path.</figcaption>
+      </figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <h3>Alerts that fix themselves, or ask first</h3>
+        <p>When a system runs low on disk, a script clears old logs and caches, then checks again. Known causes get a one-line explanation. Anything else gets a read-only AI investigation, and the proposed fix comes to my phone. I reply “fix” to run it.</p>
+        <p>Storage and cluster changes never run this way, and every action has limits and an off switch.</p>
+        <p>I had planned automatic restarts too. The alert history showed a restart was never the right fix, so I turned them off.</p>
+      </div>
+      <figure>
+        <div class="chat">
+          <p class="in"><strong>Fixed automatically</strong> The monitoring server was low on disk: 14.9% free, now 26.3%.</p>
+          <p class="in"><strong>Needs your OK</strong> The photo service stopped after an update. Proposed fix: go back to the previous version. Reply “fix” to run it.</p>
+          <p class="out">fix</p>
+          <p class="in"><strong>Done</strong> The service is answering again.</p>
+        </div>
+        <figcaption>The first message is a real fix from October 10, 2026, reworded. The rest is an example.</figcaption>
+      </figure>
+    </article>
+
+    <p class="more"><a href="https://github.com/nomadsyntax/homelab">Read the longer homelab write-up on GitHub</a></p>
+  </section>
+
+  <section id="experience" class="wrap">
+    <h2>Experience</h2>
+    <ol class="jobs">
+      <li>
+        <p class="when">Apr 2026 to now</p>
+        <div>
+          <h3>Service Desk Operations Lead</h3>
+          <p class="where">Zelis, Morristown, NJ</p>
+          <ul>
+            <li>Lead service desk operations and own the automation roadmap.</li>
+            <li>Work with infrastructure, security and business teams on incidents and change control.</li>
+            <li>Mentor L1 and L2 technicians, and own the documentation standards and escalation playbooks.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Mar 2022 to Apr 2026</p>
+        <div>
+          <h3>Technical Support Engineer (L2)</h3>
+          <p class="where">Zelis, Morristown, NJ</p>
+          <ul>
+            <li>Resolved L2 and L3 issues across Entra ID, Intune, Exchange Online and on-prem Active Directory.</li>
+            <li>Led tooling migrations including Adobe, Jira and Confluence, Lucid, self-service password reset and Google Workspace.</li>
+            <li>Wrote and revised runbooks as the subject-matter expert for core IT processes.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Apr 2021 to Oct 2021</p>
+        <div>
+          <h3>Laboratory Technician</h3>
+          <p class="where">Veritas Services &amp; Engineering, via TEKsystems</p>
+          <p>Assembled, tested and integrated server, network and storage hardware.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Nov 2020 to Apr 2021</p>
+        <div>
+          <h3>Dell Field / Computer Technician</h3>
+          <p class="where">Select Source International</p>
+          <p>Installed Dell hardware, set up workstations and wrote a best-practices handbook.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Aug 2019 to Nov 2020</p>
+        <div>
+          <h3>Computer Technician</h3>
+          <p class="where">Micro Center, Paterson, NJ</p>
+          <p>Diagnosed and repaired PCs, and ranked among the location’s top technicians.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Identity and access</dt><dd>Microsoft Entra ID, Okta, Active Directory, SSO, self-service password reset, RBAC</dd></div>
+      <div><dt>Cloud and endpoint</dt><dd>Microsoft 365, Intune, Exchange Online, Windows, macOS, AWS</dd></div>
+      <div><dt>Automation</dt><dd>PowerShell, Microsoft Graph API, Atlassian Rovo agents</dd></div>
+      <div><dt>Service management</dt><dd>Jira Service Management, Confluence, ServiceNow, ITIL practices</dd></div>
+      <div><dt>Infrastructure</dt><dd>VMware ESXi, Proxmox, Windows Server, Linux, networking</dd></div>
+      <div><dt>Collaboration</dt><dd>Google Workspace, Slack, SharePoint, Adobe</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap">
+    <h2>Education and certifications</h2>
+    <dl class="skills">
+      <div><dt>Degrees</dt><dd>B.S. Information Technology, Western Governors University (in progress)<br>Computer and Network Support Technician, Lincoln Technical Institute, 2020</dd></div>
+      <div><dt>Certifications</dt><dd>CompTIA A+<br>AWS Certified Cloud Practitioner<br>LPI Linux Essentials<br>Azure Administrator AZ-104 (studying)</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I’m in New Jersey, near New York City. Ask me how any of this works.</p>
+    <ul>
+      <li><a href="mailto:Geovanny.Pimentel@gmail.com">Geovanny.Pimentel@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/geovanny-pimentel">linkedin.com/in/geovanny-pimentel</a></li>
+      <li><a href="https://github.com/nomadsyntax">github.com/nomadsyntax</a></li>
+      <li><a href="Geovanny-Pimentel-Resume.pdf">Resume (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
